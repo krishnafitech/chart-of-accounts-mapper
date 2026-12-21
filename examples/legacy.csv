@@ -1,0 +1,21 @@
+code,name
+1000,Cash at Bank - Main
+1010,Petty Cash
+1100,A/R Trade
+1200,Inventory - Finished Goods
+1500,Office Equip
+1510,Accum Depr - Office Equip
+2000,A/P Trade
+2100,Accrued Exp
+2200,GST Payable
+3000,Share Capital
+4000,Sales - Products
+4100,Sales - Services
+5000,COGS
+6000,Sal & Wages
+6010,Employer Pension Contrib
+6100,Rent Exp
+6200,Travel & Ent
+6300,Tel & Internet
+6400,Bank Charges
+6500,Misc Exp

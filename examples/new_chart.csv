@@ -1,0 +1,23 @@
+code,name,type
+10100,Cash and Cash Equivalents,Asset
+10200,Petty Cash,Asset
+11000,Accounts Receivable,Asset
+12000,Finished Goods Inventory,Asset
+15000,Office Equipment,Asset
+15100,Accumulated Depreciation Office Equipment,Asset
+20000,Accounts Payable,Liability
+21000,Accrued Expenses,Liability
+22000,Sales Tax Payable,Liability
+30000,Share Capital,Equity
+31000,Retained Earnings,Equity
+40000,Product Revenue,Revenue
+41000,Service Revenue,Revenue
+50000,Cost of Goods Sold,Expense
+60000,Salaries and Wages,Expense
+60100,Pension Expense,Expense
+61000,Rent Expense,Expense
+62000,Travel and Entertainment,Expense
+63000,Telephone and Internet,Expense
+64000,Bank Fees,Expense
+65000,Other Expenses,Expense
+66000,Software Subscriptions,Expense
