@@ -7,7 +7,7 @@ name = "chart-of-accounts-mapper"
 version = "0.1.0"
 description = "Suggest mappings from a legacy chart of accounts to a new chart by name similarity"
 readme = "README.md"
-license = {text = "MIT"}
+license = {text = "Proprietary"}
 requires-python = ">=3.10"
 dependencies = []
 
